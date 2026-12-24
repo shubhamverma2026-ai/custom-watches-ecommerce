@@ -4,7 +4,7 @@ A customizable wristwatch e-commerce storefront and non-technical owner CMS buil
 
 ## Design & Architecture Principles
 
-- **Homepage Fidelity:** Strictly follows the Canva PDF reference layout (Burgundy `#7A1C1C` & Editorial Serif brand mark, centered search bar, utility icons, full-width Hero Banner carousel, `"EXPLORE THE COLLECTION DESIGNED FOR YOU"` dynamic gradient collection bands, `"DISCOVER YOUR STYLE"` wood-framed watch carousel, and dark gradient Footer). Optional testimonials remain hidden unless enabled by the owner.
+- **Homepage Fidelity:**t (Burgundy `#7A1C1C` & Editorial Serif brand mark, centered search bar, utility icons, full-width Hero Banner carousel, `"EXPLORE THE COLLECTION DESIGNED FOR YOU"` dynamic gradient collection bands, `"DISCOVER YOUR STYLE"` wood-framed watch carousel, and dark gradient Footer). Optional testimonials remain hidden unless enabled by the owner.
 - **Separated Discovery & Customization Flows:**
   - `/discover/:slug`: Showcases collection story, watch imagery, available modification groups, choices, and additional charges.
   - `/product/:slug`: Full product gallery and interactive watch customizer with live pricing and cart integration.
@@ -48,7 +48,7 @@ npm run dev
 Configure public Supabase credentials in `.env.local` (never commit `.env*.local` and **never** expose `service_role` or secret keys in frontend code):
 
 ```env
-VITE_SUPABASE_URL=https://xnvkvjetdpghgkvatjcx.supabase.co
+VITE_SUPABASE_URL=https://xnvktjcx.supabase.co
 VITE_SUPABASE_ANON_KEY=your-publishable-or-anon-key
 ```
 
@@ -60,11 +60,9 @@ npm run build
 npx -y firebase-tools@latest deploy --only hosting --project custom-watches-store --non-interactive
 ```
 
-Hosting configuration is defined in [firebase.json](file:///d:/Desktop/watches/firebase.json) with React Router SPA rewrites (`**` → `/index.html`), cache headers for hashed assets, and security headers.
-
 ## Custom Domain Setup (Future Use)
 
-1. Open the [Firebase Hosting Console](https://console.firebase.google.com/project/custom-watches-store/hosting) for `custom-watches-store`.
+1. Open the [Firebase Hosting Console](https://console.firebase.google.com/project/custom-watches
 2. Click **Add custom domain** and enter your domain (e.g., `customwatches.in` or `www.customwatches.in`).
 3. Add the TXT verification record and A/CNAME DNS records provided by Firebase at your domain registrar.
 4. Wait for SSL certificate provisioning (automatic via Firebase Hosting).
