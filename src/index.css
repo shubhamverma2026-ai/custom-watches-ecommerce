@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-brand-burgundy: #7a1c1c;
+  --color-brand-burgundy-dark: #5d1414;
+  --color-brand-cream: #f7f3ea;
+  --color-brand-blush: #fde8eb;
+  --color-brand-charcoal: #1a1a1a;
+  --color-brand-ink: #111111;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-editorial {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+/* Gallery wood-frame motif matching the Discover Your Style cards in the reference PDF */
+.watch-wood-frame {
+  background: linear-gradient(135deg, #c8a27a 0%, #b0875f 35%, #d2ae87 65%, #9f754d 100%);
+  padding: 14px;
+  box-shadow:
+    inset 0 1px 2px rgba(255, 255, 255, 0.45),
+    inset 0 -2px 4px rgba(62, 39, 18, 0.45),
+    0 12px 26px -6px rgba(0, 0, 0, 0.22);
+}
+
+.watch-wood-frame-inner {
+  background-color: #ffffff;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.14);
+}
+
+/* Hide scrollbars cleanly for horizontal carousels while preserving scroll/swipe */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
